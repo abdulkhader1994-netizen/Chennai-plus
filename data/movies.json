@@ -1,15 +1,6 @@
 {
- "updated": "2026-11-29T13:04:54.456Z",
+ "updated": "2026-11-29T21:26:07.220Z",
  "items": [
-  {
-   "id": 1384528,
-   "title": "O.M: Operation Mole",
-   "lang": "Tamil",
-   "genre": "Crime, Action",
-   "date": "2026-11-20",
-   "poster": "https://image.tmdb.org/t/p/w342/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
-   "rating": null
-  },
   {
    "id": 1402181,
    "title": "Scene",
@@ -18,6 +9,15 @@
    "date": "2026-11-06",
    "poster": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
    "rating": 8.1
+  },
+  {
+   "id": 1384528,
+   "title": "O.M: Operation Mole",
+   "lang": "Tamil",
+   "genre": "Crime, Action",
+   "date": "2026-11-20",
+   "poster": "https://image.tmdb.org/t/p/w342/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+   "rating": null
   },
   {
    "id": 1327835,
@@ -38,15 +38,6 @@
    "rating": null
   },
   {
-   "id": 1540824,
-   "title": "Sathyavan Savithiri",
-   "lang": "Tamil",
-   "genre": "Drama, Crime",
-   "date": "2026-11-20",
-   "poster": "https://image.tmdb.org/t/p/w342/6CTZmOW9YrHxxaYjK56rB8DvefR.jpg",
-   "rating": null
-  },
-  {
    "id": 1800255,
    "title": "Enemy Of The Smuggler",
    "lang": "Tamil",
@@ -56,19 +47,19 @@
    "rating": null
   },
   {
-   "id": 1655020,
-   "title": "John Doe",
+   "id": 1540824,
+   "title": "Sathyavan Savithiri",
    "lang": "Tamil",
-   "genre": "Action, Mystery",
-   "date": "2026-11-13",
-   "poster": "https://image.tmdb.org/t/p/w342/nt7ErINVZAJ3PIprfSYJJshaFJc.jpg",
+   "genre": "Drama, Crime",
+   "date": "2026-11-20",
+   "poster": "https://image.tmdb.org/t/p/w342/6CTZmOW9YrHxxaYjK56rB8DvefR.jpg",
    "rating": null
   },
   {
    "id": 1213227,
    "title": "Train",
    "lang": "Tamil",
-   "genre": "Thriller, Drama",
+   "genre": "Action, Thriller",
    "date": "2026-12-04",
    "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
    "rating": null
@@ -83,12 +74,21 @@
    "rating": null
   },
   {
-   "id": 1318314,
-   "title": "Irandu Vaanam",
+   "id": 1655020,
+   "title": "John Doe",
    "lang": "Tamil",
-   "genre": "Romance, Fantasy",
-   "date": "2026-12-11",
-   "poster": "https://image.tmdb.org/t/p/w342/7G71CQINlT9lFlT9xxTrwdqnUfs.jpg",
+   "genre": "Action, Mystery",
+   "date": "2026-11-13",
+   "poster": "https://image.tmdb.org/t/p/w342/nt7ErINVZAJ3PIprfSYJJshaFJc.jpg",
+   "rating": null
+  },
+  {
+   "id": 1306500,
+   "title": "Moon Walk",
+   "lang": "Tamil",
+   "genre": "Comedy, Drama",
+   "date": "2026-12-24",
+   "poster": "https://image.tmdb.org/t/p/w342/r6tHsCtTnLJ7aK6B8yl25jY49Jq.jpg",
    "rating": null
   },
   {
@@ -125,7 +125,7 @@
    "genre": "Comedy, Romance",
    "date": "2026-11-27",
    "poster": "https://image.tmdb.org/t/p/w342/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-   "rating": 7.1
+   "rating": 7.2
   }
  ]
 }
