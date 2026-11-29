@@ -1,18 +1,15 @@
 {
- "at": "2026-11-22T04:39:16.855Z",
+ "at": "2026-11-29T04:41:38.656Z",
  "summary": {
-  "stops": 3754,
+  "stops": 3892,
   "bus": 3925,
   "busNumbers": 2099,
-  "train": 0,
-  "metro": 0
+  "train": 7,
+  "metro": 8
  },
  "log": [
   "gtfs: 5402 routes, 6542 stops, 1389081 stop_times rows, 4725 patterns, metro patterns skipped 791",
-  "overpass-api.de: fetch failed",
-  "maps.mail.ru: HTTP 504",
-  "overpass.kumi.systems: The operation was aborted due to timeout",
-  "osm failed: all map services failed"
+  "osm: 20 train/metro routes"
  ],
  "sample": [
   [
