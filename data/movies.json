@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:26:07.220Z",
+ "updated": "2026-11-30T13:11:03.842Z",
  "items": [
   {
    "id": 1402181,
@@ -107,7 +107,16 @@
    "genre": "Documentary",
    "date": "2026-11-26",
    "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-   "rating": 8.5
+   "rating": 8.4
+  },
+  {
+   "id": 1400940,
+   "title": "Clayface",
+   "lang": "English",
+   "genre": "Horror, Thriller",
+   "date": "2026-10-23",
+   "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+   "rating": 7.4
   },
   {
    "id": 1562642,
@@ -117,15 +126,6 @@
    "date": "2026-11-11",
    "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
    "rating": 8.7
-  },
-  {
-   "id": 1400336,
-   "title": "Focker In-Law",
-   "lang": "English",
-   "genre": "Comedy, Romance",
-   "date": "2026-11-27",
-   "poster": "https://image.tmdb.org/t/p/w342/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-   "rating": 7.2
   }
  ]
 }
