@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:11:03.842Z",
+ "updated": "2026-12-01T04:05:44.822Z",
  "items": [
   {
    "id": 1402181,
@@ -47,21 +47,21 @@
    "rating": null
   },
   {
-   "id": 1540824,
-   "title": "Sathyavan Savithiri",
-   "lang": "Tamil",
-   "genre": "Drama, Crime",
-   "date": "2026-11-20",
-   "poster": "https://image.tmdb.org/t/p/w342/6CTZmOW9YrHxxaYjK56rB8DvefR.jpg",
-   "rating": null
-  },
-  {
    "id": 1213227,
    "title": "Train",
    "lang": "Tamil",
    "genre": "Action, Thriller",
    "date": "2026-12-04",
    "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
+   "rating": null
+  },
+  {
+   "id": 1540824,
+   "title": "Sathyavan Savithiri",
+   "lang": "Tamil",
+   "genre": "Drama, Crime",
+   "date": "2026-11-20",
+   "poster": "https://image.tmdb.org/t/p/w342/6CTZmOW9YrHxxaYjK56rB8DvefR.jpg",
    "rating": null
   },
   {
@@ -74,15 +74,6 @@
    "rating": null
   },
   {
-   "id": 1655020,
-   "title": "John Doe",
-   "lang": "Tamil",
-   "genre": "Action, Mystery",
-   "date": "2026-11-13",
-   "poster": "https://image.tmdb.org/t/p/w342/nt7ErINVZAJ3PIprfSYJJshaFJc.jpg",
-   "rating": null
-  },
-  {
    "id": 1306500,
    "title": "Moon Walk",
    "lang": "Tamil",
@@ -92,13 +83,22 @@
    "rating": null
   },
   {
+   "id": 1655020,
+   "title": "John Doe",
+   "lang": "Tamil",
+   "genre": "Action, Mystery",
+   "date": "2026-11-13",
+   "poster": "https://image.tmdb.org/t/p/w342/nt7ErINVZAJ3PIprfSYJJshaFJc.jpg",
+   "rating": null
+  },
+  {
    "id": 1300968,
    "title": "The Hunger Games: Sunrise on the Reaping",
    "lang": "English",
    "genre": "Science Fiction, Action",
    "date": "2026-11-20",
    "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-   "rating": 7.7
+   "rating": 7.6
   },
   {
    "id": 1765072,
@@ -125,7 +125,7 @@
    "genre": "Action, Thriller",
    "date": "2026-11-11",
    "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-   "rating": 8.7
+   "rating": 8.6
   }
  ]
 }
