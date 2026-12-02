@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:59:38.451Z",
+ "updated": "2026-12-02T18:08:11.831Z",
  "items": [
   {
    "id": 1402181,
@@ -56,21 +56,21 @@
    "rating": null
   },
   {
-   "id": 1596658,
-   "title": "Hello Kadhal",
-   "lang": "Tamil",
-   "genre": "Romance, Comedy",
-   "date": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg",
-   "rating": null
-  },
-  {
    "id": 1540824,
    "title": "Sathyavan Savithiri",
    "lang": "Tamil",
    "genre": "Drama, Crime",
    "date": "2026-11-20",
    "poster": "https://image.tmdb.org/t/p/w342/6CTZmOW9YrHxxaYjK56rB8DvefR.jpg",
+   "rating": null
+  },
+  {
+   "id": 1596658,
+   "title": "Hello Kadhal",
+   "lang": "Tamil",
+   "genre": "Romance, Comedy",
+   "date": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg",
    "rating": null
   },
   {
@@ -83,12 +83,12 @@
    "rating": null
   },
   {
-   "id": 1655020,
-   "title": "John Doe",
+   "id": 1503283,
+   "title": "Makkal Kaavalan",
    "lang": "Tamil",
-   "genre": "Action, Mystery",
-   "date": "2026-11-13",
-   "poster": "https://image.tmdb.org/t/p/w342/nt7ErINVZAJ3PIprfSYJJshaFJc.jpg",
+   "genre": "Action, Crime",
+   "date": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/jJfKOTpZEquF6Z8ETwGMnAdUoug.jpg",
    "rating": null
   },
   {
@@ -110,15 +110,6 @@
    "rating": 8.4
   },
   {
-   "id": 1400940,
-   "title": "Clayface",
-   "lang": "English",
-   "genre": "Horror, Thriller",
-   "date": "2026-10-23",
-   "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-   "rating": 7.4
-  },
-  {
    "id": 1562642,
    "title": "Ghost Soldier",
    "lang": "English",
@@ -126,6 +117,15 @@
    "date": "2026-11-11",
    "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
    "rating": 8.6
+  },
+  {
+   "id": 1400336,
+   "title": "Focker In-Law",
+   "lang": "English",
+   "genre": "Comedy, Romance",
+   "date": "2026-11-27",
+   "poster": "https://image.tmdb.org/t/p/w342/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+   "rating": 7.2
   }
  ]
 }
