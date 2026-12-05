@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:22:32.831Z",
+ "updated": "2026-12-05T01:59:57.017Z",
  "items": [
   {
    "id": 1402181,
@@ -47,15 +47,6 @@
    "rating": null
   },
   {
-   "id": 1800255,
-   "title": "Enemy Of The Smuggler",
-   "lang": "Tamil",
-   "genre": "Crime, Action",
-   "date": "2026-10-30",
-   "poster": "https://image.tmdb.org/t/p/w342/pDZxgWM1t2fTOB5IUyPJGlDFthl.jpg",
-   "rating": null
-  },
-  {
    "id": 1596658,
    "title": "Hello Kadhal",
    "lang": "Tamil",
@@ -92,6 +83,15 @@
    "rating": null
   },
   {
+   "id": 1713187,
+   "title": "Thagappan",
+   "lang": "Tamil",
+   "genre": "Action, Drama",
+   "date": "2026-12-24",
+   "poster": "https://image.tmdb.org/t/p/w342/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+   "rating": null
+  },
+  {
    "id": 1300968,
    "title": "The Hunger Games: Sunrise on the Reaping",
    "lang": "English",
@@ -116,7 +116,7 @@
    "genre": "Action, Thriller",
    "date": "2026-11-11",
    "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-   "rating": 8.5
+   "rating": 8.6
   },
   {
    "id": 1400336,
