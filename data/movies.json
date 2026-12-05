@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:32:35.867Z",
+ "updated": "2026-12-05T19:09:37.909Z",
  "items": [
   {
    "id": 1402181,
@@ -11,21 +11,21 @@
    "rating": 8.1
   },
   {
-   "id": 1384528,
-   "title": "O.M: Operation Mole",
-   "lang": "Tamil",
-   "genre": "Crime, Action",
-   "date": "2026-11-20",
-   "poster": "https://image.tmdb.org/t/p/w342/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
-   "rating": null
-  },
-  {
    "id": 1327835,
    "title": "Mookuthi Amman 2",
    "lang": "Tamil",
    "genre": "Fantasy, Drama",
    "date": "2026-11-06",
    "poster": "https://image.tmdb.org/t/p/w342/dNNzsstJeQxnESyH0hZcLGblLMz.jpg",
+   "rating": null
+  },
+  {
+   "id": 1384528,
+   "title": "O.M: Operation Mole",
+   "lang": "Tamil",
+   "genre": "Crime, Action",
+   "date": "2026-11-20",
+   "poster": "https://image.tmdb.org/t/p/w342/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
    "rating": null
   },
   {
@@ -38,21 +38,21 @@
    "rating": null
   },
   {
-   "id": 1503283,
-   "title": "Makkal Kaavalan",
-   "lang": "Tamil",
-   "genre": "Drama, Action",
-   "date": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
-   "rating": null
-  },
-  {
    "id": 1213227,
    "title": "Train",
    "lang": "Tamil",
    "genre": "Action, Thriller",
    "date": "2026-12-04",
    "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
+   "rating": null
+  },
+  {
+   "id": 1503283,
+   "title": "Makkal Kaavalan",
+   "lang": "Tamil",
+   "genre": "Drama, Action",
+   "date": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
    "rating": null
   },
   {
@@ -65,21 +65,12 @@
    "rating": null
   },
   {
-   "id": 1655020,
-   "title": "John Doe",
+   "id": 1531050,
+   "title": "Black Gold",
    "lang": "Tamil",
-   "genre": "Action, Mystery",
+   "genre": "Action, Drama",
    "date": "2026-11-13",
-   "poster": "https://image.tmdb.org/t/p/w342/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
-   "rating": null
-  },
-  {
-   "id": 1540824,
-   "title": "Sathyavan Savithiri",
-   "lang": "Tamil",
-   "genre": "Drama, Crime",
-   "date": "2026-11-20",
-   "poster": "https://image.tmdb.org/t/p/w342/6CTZmOW9YrHxxaYjK56rB8DvefR.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/vbgDuy8pddcNGhUUhYFy30N8EL3.jpg",
    "rating": null
   },
   {
@@ -89,6 +80,15 @@
    "genre": "Action, Drama",
    "date": "2026-12-24",
    "poster": "https://image.tmdb.org/t/p/w342/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+   "rating": null
+  },
+  {
+   "id": 1540824,
+   "title": "Sathyavan Savithiri",
+   "lang": "Tamil",
+   "genre": "Drama, Crime",
+   "date": "2026-11-20",
+   "poster": "https://image.tmdb.org/t/p/w342/6CTZmOW9YrHxxaYjK56rB8DvefR.jpg",
    "rating": null
   },
   {
@@ -125,7 +125,7 @@
    "genre": "Comedy, Romance",
    "date": "2026-11-27",
    "poster": "https://image.tmdb.org/t/p/w342/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-   "rating": 7.2
+   "rating": 7.1
   }
  ]
 }
