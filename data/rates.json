@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:41:16.010Z",
+ "updated": "2026-12-08T10:25:16.566Z",
  "fuel": {
   "asOf": "2026-10-25",
   "petrol": 107.76,
@@ -7,16 +7,16 @@
   "note": "Chennai retail price per litre. Update when oil companies revise prices."
  },
  "gold": {
-  "k24": 13689,
-  "k22": 12539,
-  "k18": 10267,
-  "change": -33,
-  "usdOz": 3780.389893,
-  "usdInr": 93.155299
+  "k24": 13649,
+  "k22": 12502,
+  "k18": 10237,
+  "change": -73,
+  "usdOz": 3783.26001,
+  "usdInr": 92.816764
  },
  "silver": {
-  "gram": 164.7,
-  "kg": 164720
+  "gram": 164.9,
+  "kg": 164866
  },
  "history": [
   {
@@ -137,7 +137,7 @@
   },
   {
    "date": "2026-12-08",
-   "k24": 13689
+   "k24": 13649
   }
  ]
 }
