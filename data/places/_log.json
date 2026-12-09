@@ -1,10 +1,7 @@
 {
- "at": "2026-12-08T18:43:18.212Z",
- "summary": {},
- "log": [
-  "maps.mail.ru: HTTP 504",
-  "overpass-api.de: HTTP 502",
-  "overpass.kumi.systems: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-  "pharmacy skipped: all map services failed"
- ]
+ "at": "2026-12-09T05:54:24.609Z",
+ "summary": {
+  "pharmacy": 321
+ },
+ "log": []
 }
