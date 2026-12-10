@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:41:42.767Z",
+ "updated": "2026-12-10T11:09:28.951Z",
  "items": [
   {
    "id": 1402181,
@@ -8,7 +8,7 @@
    "genre": "Comedy, Romance",
    "date": "2026-11-06",
    "poster": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-   "rating": 7.8
+   "rating": 7.7
   },
   {
    "id": 1327835,
@@ -125,7 +125,7 @@
    "genre": "Action, Thriller",
    "date": "2026-11-11",
    "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-   "rating": 8.6
+   "rating": 8.5
   }
  ]
 }
