@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:37:56.689Z",
+ "updated": "2026-12-11T21:47:49.925Z",
  "items": [
   {
    "id": 1327835,
@@ -56,30 +56,21 @@
    "rating": null
   },
   {
+   "id": 1713187,
+   "title": "Thagappan",
+   "lang": "Tamil",
+   "genre": "Action, Drama",
+   "date": "2026-12-24",
+   "poster": "https://image.tmdb.org/t/p/w342/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+   "rating": null
+  },
+  {
    "id": 1655020,
-   "title": "जॉन डो",
+   "title": "John Doe",
    "lang": "Tamil",
    "genre": "Action, Mystery",
    "date": "2026-11-13",
-   "poster": "https://image.tmdb.org/t/p/w342/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
-   "rating": null
-  },
-  {
-   "id": 1544033,
-   "title": "Asareeri",
-   "lang": "Tamil",
-   "genre": "Thriller, Action",
-   "date": "2027-01-01",
-   "poster": "https://image.tmdb.org/t/p/w342/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
-   "rating": null
-  },
-  {
-   "id": 1531050,
-   "title": "Black Gold",
-   "lang": "Tamil",
-   "genre": "Action, Drama",
-   "date": "2026-11-13",
-   "poster": "https://image.tmdb.org/t/p/w342/vbgDuy8pddcNGhUUhYFy30N8EL3.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg",
    "rating": null
   },
   {
@@ -89,6 +80,15 @@
    "genre": "Adventure, Comedy",
    "date": "2027-01-01",
    "poster": "https://image.tmdb.org/t/p/w342/6dYxa367Qr54DWG0tm4obv6G9k6.jpg",
+   "rating": null
+  },
+  {
+   "id": 1544033,
+   "title": "Asareeri",
+   "lang": "Tamil",
+   "genre": "Thriller, Action",
+   "date": "2027-01-01",
+   "poster": "https://image.tmdb.org/t/p/w342/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
    "rating": null
   },
   {
@@ -115,7 +115,7 @@
    "lang": "English",
    "genre": "Documentary",
    "date": "2026-11-26",
-   "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
    "rating": 8.3
   },
   {
