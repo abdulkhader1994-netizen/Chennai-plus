@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-10T11:09:28.951Z",
+ "updated": "2026-12-11T04:37:56.689Z",
  "items": [
-  {
-   "id": 1402181,
-   "title": "Scene",
-   "lang": "Tamil",
-   "genre": "Comedy, Romance",
-   "date": "2026-11-06",
-   "poster": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-   "rating": 7.7
-  },
   {
    "id": 1327835,
    "title": "Mookuthi Amman 2",
@@ -65,12 +56,21 @@
    "rating": null
   },
   {
-   "id": 976521,
-   "title": "Vettuvam",
+   "id": 1655020,
+   "title": "जॉन डो",
    "lang": "Tamil",
-   "genre": "Science Fiction, Action",
-   "date": "2027-01-15",
-   "poster": "https://image.tmdb.org/t/p/w342/x02PR8jE4KqoK7YeKZRq1vKi9Dh.jpg",
+   "genre": "Action, Mystery",
+   "date": "2026-11-13",
+   "poster": "https://image.tmdb.org/t/p/w342/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
+   "rating": null
+  },
+  {
+   "id": 1544033,
+   "title": "Asareeri",
+   "lang": "Tamil",
+   "genre": "Thriller, Action",
+   "date": "2027-01-01",
+   "poster": "https://image.tmdb.org/t/p/w342/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
    "rating": null
   },
   {
@@ -83,12 +83,12 @@
    "rating": null
   },
   {
-   "id": 1713187,
-   "title": "Thagappan",
+   "id": 1827631,
+   "title": "Navoria",
    "lang": "Tamil",
-   "genre": "Action, Drama",
-   "date": "2026-12-24",
-   "poster": "https://image.tmdb.org/t/p/w342/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+   "genre": "Adventure, Comedy",
+   "date": "2027-01-01",
+   "poster": "https://image.tmdb.org/t/p/w342/6dYxa367Qr54DWG0tm4obv6G9k6.jpg",
    "rating": null
   },
   {
