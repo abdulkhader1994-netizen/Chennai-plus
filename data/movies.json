@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-11T21:47:49.925Z",
+ "updated": "2026-12-12T11:45:28.319Z",
  "items": [
-  {
-   "id": 1327835,
-   "title": "Mookuthi Amman 2",
-   "lang": "Tamil",
-   "genre": "Fantasy, Drama",
-   "date": "2026-11-06",
-   "poster": "https://image.tmdb.org/t/p/w342/48gNsyQg8CCTdcGEcqIdXiZWqIu.jpg",
-   "rating": null
-  },
   {
    "id": 1384528,
    "title": "O.M: Operation Mole",
@@ -89,6 +80,15 @@
    "genre": "Thriller, Action",
    "date": "2027-01-01",
    "poster": "https://image.tmdb.org/t/p/w342/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
+   "rating": null
+  },
+  {
+   "id": 976521,
+   "title": "Vettuvam",
+   "lang": "Tamil",
+   "genre": "Science Fiction, Action",
+   "date": "2027-01-15",
+   "poster": "https://image.tmdb.org/t/p/w342/x02PR8jE4KqoK7YeKZRq1vKi9Dh.jpg",
    "rating": null
   },
   {
