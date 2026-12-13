@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:45:28.319Z",
+ "updated": "2026-12-13T04:06:32.762Z",
  "items": [
   {
    "id": 1384528,
@@ -11,12 +11,12 @@
    "rating": null
   },
   {
-   "id": 1503283,
-   "title": "Makkal Kaavalan",
+   "id": 1655020,
+   "title": "John Doe",
    "lang": "Tamil",
-   "genre": "Drama, Action",
-   "date": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
+   "genre": "Action, Mystery",
+   "date": "2026-11-13",
+   "poster": "https://image.tmdb.org/t/p/w342/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg",
    "rating": null
   },
   {
@@ -29,21 +29,21 @@
    "rating": null
   },
   {
+   "id": 1503283,
+   "title": "Makkal Kaavalan",
+   "lang": "Tamil",
+   "genre": "Drama, Action",
+   "date": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
+   "rating": null
+  },
+  {
    "id": 1680033,
    "title": "Appa Kutty",
    "lang": "Tamil",
    "genre": "Crime, Thriller",
    "date": "2026-11-20",
    "poster": "https://image.tmdb.org/t/p/w342/6h0XuDkjNOTYpmdMop5nDrBREum.jpg",
-   "rating": null
-  },
-  {
-   "id": 1596658,
-   "title": "Hello Kadhal",
-   "lang": "Tamil",
-   "genre": "Romance, Comedy",
-   "date": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg",
    "rating": null
   },
   {
@@ -56,12 +56,12 @@
    "rating": null
   },
   {
-   "id": 1655020,
-   "title": "John Doe",
+   "id": 1596658,
+   "title": "Hello Kadhal",
    "lang": "Tamil",
-   "genre": "Action, Mystery",
-   "date": "2026-11-13",
-   "poster": "https://image.tmdb.org/t/p/w342/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg",
+   "genre": "Romance, Comedy",
+   "date": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg",
    "rating": null
   },
   {
@@ -83,12 +83,12 @@
    "rating": null
   },
   {
-   "id": 976521,
-   "title": "Vettuvam",
+   "id": 1404362,
+   "title": "Mr. Bhaarath",
    "lang": "Tamil",
-   "genre": "Science Fiction, Action",
-   "date": "2027-01-15",
-   "poster": "https://image.tmdb.org/t/p/w342/x02PR8jE4KqoK7YeKZRq1vKi9Dh.jpg",
+   "genre": "Romance, Comedy",
+   "date": "2026-12-11",
+   "poster": "https://image.tmdb.org/t/p/w342/dtCv7ukIeiein6GKpIVjSzn6qA5.jpg",
    "rating": null
   },
   {
