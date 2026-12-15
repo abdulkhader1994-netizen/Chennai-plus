@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:42:33.427Z",
+ "updated": "2026-12-15T06:21:49.134Z",
  "items": [
   {
    "id": 1384528,
@@ -17,6 +17,15 @@
    "genre": "Action, Mystery",
    "date": "2026-11-13",
    "poster": "https://image.tmdb.org/t/p/w342/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg",
+   "rating": null
+  },
+  {
+   "id": 1680033,
+   "title": "Appa Kutty",
+   "lang": "Tamil",
+   "genre": "Crime, Thriller",
+   "date": "2026-11-20",
+   "poster": "https://image.tmdb.org/t/p/w342/6h0XuDkjNOTYpmdMop5nDrBREum.jpg",
    "rating": null
   },
   {
@@ -38,15 +47,6 @@
    "rating": null
   },
   {
-   "id": 1680033,
-   "title": "Appa Kutty",
-   "lang": "Tamil",
-   "genre": "Crime, Thriller",
-   "date": "2026-11-20",
-   "poster": "https://image.tmdb.org/t/p/w342/6h0XuDkjNOTYpmdMop5nDrBREum.jpg",
-   "rating": null
-  },
-  {
    "id": 1713187,
    "title": "Thagappan",
    "lang": "Tamil",
@@ -56,21 +56,21 @@
    "rating": null
   },
   {
-   "id": 1596658,
-   "title": "Hello Kadhal",
-   "lang": "Tamil",
-   "genre": "Romance, Comedy",
-   "date": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg",
-   "rating": null
-  },
-  {
    "id": 1827631,
    "title": "Navoria",
    "lang": "Tamil",
    "genre": "Adventure, Comedy",
    "date": "2027-01-01",
    "poster": "https://image.tmdb.org/t/p/w342/6dYxa367Qr54DWG0tm4obv6G9k6.jpg",
+   "rating": null
+  },
+  {
+   "id": 1596658,
+   "title": "Hello Kadhal",
+   "lang": "Tamil",
+   "genre": "Romance, Comedy",
+   "date": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg",
    "rating": null
   },
   {
@@ -125,7 +125,7 @@
    "genre": "Action, Thriller",
    "date": "2026-11-11",
    "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-   "rating": 8.6
+   "rating": 8.5
   }
  ]
 }
