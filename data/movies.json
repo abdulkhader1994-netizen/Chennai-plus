@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:21:49.134Z",
+ "updated": "2026-12-16T02:33:56.970Z",
  "items": [
   {
    "id": 1384528,
@@ -29,15 +29,6 @@
    "rating": null
   },
   {
-   "id": 1503283,
-   "title": "Makkal Kaavalan",
-   "lang": "Tamil",
-   "genre": "Drama, Action",
-   "date": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
-   "rating": null
-  },
-  {
    "id": 1213227,
    "title": "Train",
    "lang": "Tamil",
@@ -47,12 +38,12 @@
    "rating": null
   },
   {
-   "id": 1713187,
-   "title": "Thagappan",
+   "id": 1503283,
+   "title": "Makkal Kaavalan",
    "lang": "Tamil",
-   "genre": "Action, Drama",
-   "date": "2026-12-24",
-   "poster": "https://image.tmdb.org/t/p/w342/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+   "genre": "Drama, Action",
+   "date": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
    "rating": null
   },
   {
@@ -65,21 +56,30 @@
    "rating": null
   },
   {
-   "id": 1596658,
-   "title": "Hello Kadhal",
-   "lang": "Tamil",
-   "genre": "Romance, Comedy",
-   "date": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg",
-   "rating": null
-  },
-  {
    "id": 1544033,
    "title": "Asareeri",
    "lang": "Tamil",
    "genre": "Thriller, Action",
    "date": "2027-01-01",
    "poster": "https://image.tmdb.org/t/p/w342/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
+   "rating": null
+  },
+  {
+   "id": 1713187,
+   "title": "Thagappan",
+   "lang": "Tamil",
+   "genre": "Action, Drama",
+   "date": "2026-12-24",
+   "poster": "https://image.tmdb.org/t/p/w342/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+   "rating": null
+  },
+  {
+   "id": 1596658,
+   "title": "Hello Kadhal",
+   "lang": "Tamil",
+   "genre": "Romance, Comedy",
+   "date": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg",
    "rating": null
   },
   {
@@ -125,7 +125,7 @@
    "genre": "Action, Thriller",
    "date": "2026-11-11",
    "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-   "rating": 8.5
+   "rating": 8.4
   }
  ]
 }
