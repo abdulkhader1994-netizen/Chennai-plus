@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:04:11.919Z",
+ "updated": "2026-12-16T22:17:46.923Z",
  "items": [
   {
    "id": 1384528,
@@ -29,15 +29,6 @@
    "rating": null
   },
   {
-   "id": 1213227,
-   "title": "Train",
-   "lang": "Tamil",
-   "genre": "Action, Thriller",
-   "date": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
-   "rating": null
-  },
-  {
    "id": 1503283,
    "title": "Makkal Kaavalan",
    "lang": "Tamil",
@@ -47,12 +38,21 @@
    "rating": null
   },
   {
-   "id": 1827631,
-   "title": "Navoria",
+   "id": 1213227,
+   "title": "Train",
    "lang": "Tamil",
-   "genre": "Adventure, Comedy",
-   "date": "2027-01-01",
-   "poster": "https://image.tmdb.org/t/p/w342/6dYxa367Qr54DWG0tm4obv6G9k6.jpg",
+   "genre": "Action, Thriller",
+   "date": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
+   "rating": null
+  },
+  {
+   "id": 1713187,
+   "title": "Thagappan",
+   "lang": "Tamil",
+   "genre": "Action, Drama",
+   "date": "2026-12-24",
+   "poster": "https://image.tmdb.org/t/p/w342/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
    "rating": null
   },
   {
@@ -65,12 +65,12 @@
    "rating": null
   },
   {
-   "id": 1713187,
-   "title": "Thagappan",
+   "id": 1827631,
+   "title": "Navoria",
    "lang": "Tamil",
-   "genre": "Action, Drama",
-   "date": "2026-12-24",
-   "poster": "https://image.tmdb.org/t/p/w342/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+   "genre": "Adventure, Comedy",
+   "date": "2027-01-01",
+   "poster": "https://image.tmdb.org/t/p/w342/6dYxa367Qr54DWG0tm4obv6G9k6.jpg",
    "rating": null
   },
   {
@@ -98,7 +98,7 @@
    "genre": "Science Fiction, Action",
    "date": "2026-12-17",
    "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-   "rating": 7.1
+   "rating": 7
   },
   {
    "id": 1170608,
@@ -106,8 +106,8 @@
    "lang": "English",
    "genre": "Science Fiction, Adventure",
    "date": "2026-12-18",
-   "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
-   "rating": 6.8
+   "poster": "https://image.tmdb.org/t/p/w342/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+   "rating": 6.9
   },
   {
    "id": 1300968,
