@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:59:18.447Z",
+ "updated": "2026-12-17T23:50:00.991Z",
  "items": [
   {
    "id": 1384528,
@@ -47,30 +47,12 @@
    "rating": null
   },
   {
-   "id": 1713187,
-   "title": "Thagappan",
-   "lang": "Tamil",
-   "genre": "Action, Drama",
-   "date": "2026-12-24",
-   "poster": "https://image.tmdb.org/t/p/w342/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
-   "rating": null
-  },
-  {
    "id": 1544033,
    "title": "Asareeri",
    "lang": "Tamil",
    "genre": "Thriller, Action",
    "date": "2027-01-01",
    "poster": "https://image.tmdb.org/t/p/w342/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
-   "rating": null
-  },
-  {
-   "id": 1827631,
-   "title": "Navoria",
-   "lang": "Tamil",
-   "genre": "Adventure, Comedy",
-   "date": "2027-01-01",
-   "poster": "https://image.tmdb.org/t/p/w342/6dYxa367Qr54DWG0tm4obv6G9k6.jpg",
    "rating": null
   },
   {
@@ -83,12 +65,30 @@
    "rating": null
   },
   {
-   "id": 1404362,
-   "title": "Mr. Bhaarath",
+   "id": 1827631,
+   "title": "Navoria",
    "lang": "Tamil",
-   "genre": "Romance, Comedy",
-   "date": "2026-12-11",
-   "poster": "https://image.tmdb.org/t/p/w342/dtCv7ukIeiein6GKpIVjSzn6qA5.jpg",
+   "genre": "Adventure, Comedy",
+   "date": "2027-01-01",
+   "poster": "https://image.tmdb.org/t/p/w342/6dYxa367Qr54DWG0tm4obv6G9k6.jpg",
+   "rating": null
+  },
+  {
+   "id": 1728047,
+   "title": "Delivery Boy",
+   "lang": "Tamil",
+   "genre": "Action, Drama",
+   "date": "2026-11-27",
+   "poster": "https://image.tmdb.org/t/p/w342/5JykVg5yWm5QiFyeEBq3diDmI5.jpg",
+   "rating": null
+  },
+  {
+   "id": 1874510,
+   "title": "Saagaavaram",
+   "lang": "Tamil",
+   "genre": "Drama",
+   "date": "2027-01-08",
+   "poster": "https://image.tmdb.org/t/p/w342/vmkxAsqUofM1ZRWQpPtvMrKGhT4.jpg",
    "rating": null
   },
   {
@@ -98,7 +98,7 @@
    "genre": "Science Fiction, Action",
    "date": "2026-12-17",
    "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-   "rating": 6.8
+   "rating": 6.7
   },
   {
    "id": 1170608,
@@ -107,7 +107,7 @@
    "genre": "Science Fiction, Adventure",
    "date": "2026-12-18",
    "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
-   "rating": 7.1
+   "rating": 7.2
   },
   {
    "id": 1300968,
