@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:42:18.916Z",
+ "updated": "2026-12-19T20:07:46.155Z",
  "items": [
   {
    "id": 1384528,
@@ -7,7 +7,7 @@
    "lang": "Tamil",
    "genre": "Crime, Action",
    "date": "2026-11-20",
-   "poster": "https://image.tmdb.org/t/p/w342/ejzD11VnkLP0eQQkPhb2YuNv5GL.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/tDJZJYT3GMpO0UbpSdmsBUM5fFH.jpg",
    "rating": null
   },
   {
@@ -16,7 +16,16 @@
    "lang": "Tamil",
    "genre": "Crime, Thriller",
    "date": "2026-11-20",
-   "poster": "https://image.tmdb.org/t/p/w342/6h0XuDkjNOTYpmdMop5nDrBREum.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/r7cLAWG82my54sXZI2xJRMLCmng.jpg",
+   "rating": null
+  },
+  {
+   "id": 1540824,
+   "title": "Sathyavan Savithiri",
+   "lang": "Tamil",
+   "genre": "Drama, Crime",
+   "date": "2026-11-20",
+   "poster": "https://image.tmdb.org/t/p/w342/6CTZmOW9YrHxxaYjK56rB8DvefR.jpg",
    "rating": null
   },
   {
@@ -65,12 +74,12 @@
    "rating": null
   },
   {
-   "id": 1404362,
-   "title": "Mr. Bhaarath",
+   "id": 1675315,
+   "title": "Love Bite",
    "lang": "Tamil",
-   "genre": "Romance, Comedy",
-   "date": "2026-12-11",
-   "poster": "https://image.tmdb.org/t/p/w342/dtCv7ukIeiein6GKpIVjSzn6qA5.jpg",
+   "genre": "Horror, Comedy",
+   "date": "2026-12-18",
+   "poster": "https://image.tmdb.org/t/p/w342/66bVBd2XqsrYyuwdFnpIVDKMaT5.jpg",
    "rating": null
   },
   {
@@ -80,15 +89,6 @@
    "genre": "Action, Drama",
    "date": "2026-11-27",
    "poster": "https://image.tmdb.org/t/p/w342/5JykVg5yWm5QiFyeEBq3diDmI5.jpg",
-   "rating": null
-  },
-  {
-   "id": 1540824,
-   "title": "Sathyavan Savithiri",
-   "lang": "Tamil",
-   "genre": "Drama, Crime",
-   "date": "2026-11-20",
-   "poster": "https://image.tmdb.org/t/p/w342/6CTZmOW9YrHxxaYjK56rB8DvefR.jpg",
    "rating": null
   },
   {
