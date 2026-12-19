@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:59:28.255Z",
+ "updated": "2026-12-19T05:37:58.860Z",
  "items": [
   {
    "id": 1384528,
@@ -8,15 +8,6 @@
    "genre": "Crime, Action",
    "date": "2026-11-20",
    "poster": "https://image.tmdb.org/t/p/w342/ejzD11VnkLP0eQQkPhb2YuNv5GL.jpg",
-   "rating": null
-  },
-  {
-   "id": 1655020,
-   "title": "John Doe",
-   "lang": "Tamil",
-   "genre": "Action, Mystery",
-   "date": "2026-11-13",
-   "poster": "https://image.tmdb.org/t/p/w342/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
    "rating": null
   },
   {
@@ -92,6 +83,15 @@
    "rating": null
   },
   {
+   "id": 1540824,
+   "title": "Sathyavan Savithiri",
+   "lang": "Tamil",
+   "genre": "Drama, Crime",
+   "date": "2026-11-20",
+   "poster": "https://image.tmdb.org/t/p/w342/6CTZmOW9YrHxxaYjK56rB8DvefR.jpg",
+   "rating": null
+  },
+  {
    "id": 1003596,
    "title": "Avengers: Doomsday",
    "lang": "English",
@@ -106,7 +106,7 @@
    "lang": "English",
    "genre": "Science Fiction, Adventure",
    "date": "2026-12-18",
-   "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
    "rating": 7.3
   },
   {
