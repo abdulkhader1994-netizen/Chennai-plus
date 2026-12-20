@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:08:19.698Z",
+ "updated": "2026-12-20T22:44:29.367Z",
  "items": [
   {
    "id": 1384528,
@@ -7,7 +7,7 @@
    "lang": "Tamil",
    "genre": "Crime, Action",
    "date": "2026-11-20",
-   "poster": "https://image.tmdb.org/t/p/w342/tDJZJYT3GMpO0UbpSdmsBUM5fFH.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
    "rating": null
   },
   {
@@ -38,6 +38,15 @@
    "rating": null
   },
   {
+   "id": 1675315,
+   "title": "Love Bite",
+   "lang": "Tamil",
+   "genre": "Horror, Comedy",
+   "date": "2026-12-18",
+   "poster": "https://image.tmdb.org/t/p/w342/66bVBd2XqsrYyuwdFnpIVDKMaT5.jpg",
+   "rating": null
+  },
+  {
    "id": 1213227,
    "title": "Train",
    "lang": "Tamil",
@@ -56,15 +65,6 @@
    "rating": null
   },
   {
-   "id": 1596658,
-   "title": "Hello Kadhal",
-   "lang": "Tamil",
-   "genre": "Romance, Comedy",
-   "date": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg",
-   "rating": null
-  },
-  {
    "id": 1713187,
    "title": "Thagappan",
    "lang": "Tamil",
@@ -74,12 +74,12 @@
    "rating": null
   },
   {
-   "id": 1675315,
-   "title": "Love Bite",
+   "id": 1596658,
+   "title": "Hello Kadhal",
    "lang": "Tamil",
-   "genre": "Horror, Comedy",
-   "date": "2026-12-18",
-   "poster": "https://image.tmdb.org/t/p/w342/66bVBd2XqsrYyuwdFnpIVDKMaT5.jpg",
+   "genre": "Romance, Comedy",
+   "date": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg",
    "rating": null
   },
   {
@@ -88,7 +88,7 @@
    "lang": "Tamil",
    "genre": "Action, Drama",
    "date": "2026-11-27",
-   "poster": "https://image.tmdb.org/t/p/w342/5JykVg5yWm5QiFyeEBq3diDmI5.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/xAzU6xlo75qfa0xuk3EGAW1b2JM.jpg",
    "rating": null
   },
   {
@@ -104,7 +104,7 @@
    "id": 1170608,
    "title": "Dune: Part Three",
    "lang": "English",
-   "genre": "Science Fiction, Adventure",
+   "genre": "Science Fiction, Drama",
    "date": "2026-12-18",
    "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
    "rating": 7.4
