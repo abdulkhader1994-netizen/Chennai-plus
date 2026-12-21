@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:36:17.300Z",
+ "updated": "2026-12-21T18:44:56.369Z",
  "items": [
   {
    "id": 1384528,
@@ -38,15 +38,6 @@
    "rating": null
   },
   {
-   "id": 1675315,
-   "title": "Love Bite",
-   "lang": "Tamil",
-   "genre": "Horror, Comedy",
-   "date": "2026-12-18",
-   "poster": "https://image.tmdb.org/t/p/w342/66bVBd2XqsrYyuwdFnpIVDKMaT5.jpg",
-   "rating": null
-  },
-  {
    "id": 1213227,
    "title": "Train",
    "lang": "Tamil",
@@ -56,12 +47,21 @@
    "rating": null
   },
   {
-   "id": 1544033,
-   "title": "Asareeri",
+   "id": 1675315,
+   "title": "Love Bite",
    "lang": "Tamil",
-   "genre": "Thriller, Action",
-   "date": "2027-01-01",
-   "poster": "https://image.tmdb.org/t/p/w342/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
+   "genre": "Horror, Comedy",
+   "date": "2026-12-18",
+   "poster": "https://image.tmdb.org/t/p/w342/66bVBd2XqsrYyuwdFnpIVDKMaT5.jpg",
+   "rating": null
+  },
+  {
+   "id": 1728047,
+   "title": "Delivery Boy",
+   "lang": "Tamil",
+   "genre": "Action, Drama",
+   "date": "2026-11-27",
+   "poster": "https://image.tmdb.org/t/p/w342/xAzU6xlo75qfa0xuk3EGAW1b2JM.jpg",
    "rating": null
   },
   {
@@ -74,21 +74,21 @@
    "rating": null
   },
   {
+   "id": 1544033,
+   "title": "Asareeri",
+   "lang": "Tamil",
+   "genre": "Thriller, Action",
+   "date": "2027-01-01",
+   "poster": "https://image.tmdb.org/t/p/w342/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
+   "rating": null
+  },
+  {
    "id": 1596658,
    "title": "Hello Kadhal",
    "lang": "Tamil",
    "genre": "Romance, Comedy",
    "date": "2026-12-04",
    "poster": "https://image.tmdb.org/t/p/w342/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg",
-   "rating": null
-  },
-  {
-   "id": 1728047,
-   "title": "Delivery Boy",
-   "lang": "Tamil",
-   "genre": "Action, Drama",
-   "date": "2026-11-27",
-   "poster": "https://image.tmdb.org/t/p/w342/xAzU6xlo75qfa0xuk3EGAW1b2JM.jpg",
    "rating": null
   },
   {
