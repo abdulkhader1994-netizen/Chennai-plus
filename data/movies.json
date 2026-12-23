@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:37:08.333Z",
+ "updated": "2026-12-23T08:31:36.161Z",
  "items": [
   {
    "id": 1384528,
@@ -97,7 +97,7 @@
    "lang": "English",
    "genre": "Science Fiction, Action",
    "date": "2026-12-17",
-   "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
    "rating": 6.6
   },
   {
@@ -107,7 +107,7 @@
    "genre": "Science Fiction, Drama",
    "date": "2026-12-18",
    "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-   "rating": 7.4
+   "rating": 7.5
   },
   {
    "id": 1300968,
@@ -119,13 +119,13 @@
    "rating": 7.6
   },
   {
-   "id": 1286656,
-   "title": "I Play Rocky",
+   "id": 1381273,
+   "title": "Paper Tiger",
    "lang": "English",
-   "genre": "Drama, History",
-   "date": "2026-11-13",
-   "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-   "rating": 8.1
+   "genre": "Crime, Drama",
+   "date": "2026-11-27",
+   "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+   "rating": 7.1
   }
  ]
 }
