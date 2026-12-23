@@ -1,21 +1,15 @@
 {
- "at": "2026-12-23T01:29:17.629Z",
+ "at": "2026-12-23T10:23:10.799Z",
  "summary": {
-  "bus": 940,
-  "jewellery": 182
+  "food": 1183,
+  "cinema": 74,
+  "fireworks": 0
  },
  "log": [
   "maps.mail.ru: HTTP 504",
-  "overpass-api.de: HTTP 502",
-  "overpass.kumi.systems: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-  "food skipped: all map services failed",
   "maps.mail.ru: HTTP 504",
   "overpass-api.de: HTTP 502",
   "overpass.kumi.systems: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-  "cinema skipped: all map services failed",
-  "maps.mail.ru: HTTP 504",
-  "overpass-api.de: HTTP 502",
-  "overpass.kumi.systems: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-  "fireworks skipped: all map services failed"
+  "textiles skipped: all map services failed"
  ]
 }
