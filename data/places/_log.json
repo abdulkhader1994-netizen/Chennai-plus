@@ -1,16 +1,10 @@
 {
- "at": "2026-12-23T19:07:40.338Z",
+ "at": "2026-12-24T01:33:54.017Z",
  "summary": {
-  "hotel": 441
+  "station": 152,
+  "mechanic": 70,
+  "sweets": 86,
+  "textiles": 115
  },
- "log": [
-  "maps.mail.ru: HTTP 504",
-  "overpass-api.de: HTTP 502",
-  "overpass.kumi.systems: HTTP 504",
-  "station skipped: all map services failed",
-  "maps.mail.ru: HTTP 504",
-  "overpass-api.de: HTTP 502",
-  "overpass.kumi.systems: HTTP 504",
-  "textiles skipped: all map services failed"
- ]
+ "log": []
 }
