@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:24:21.780Z",
+ "updated": "2026-12-24T01:46:45.146Z",
  "items": [
   {
    "id": 1384528,
@@ -11,21 +11,21 @@
    "rating": null
   },
   {
-   "id": 1680033,
-   "title": "Appa Kutty",
-   "lang": "Tamil",
-   "genre": "Crime, Thriller",
-   "date": "2026-11-20",
-   "poster": "https://image.tmdb.org/t/p/w342/r7cLAWG82my54sXZI2xJRMLCmng.jpg",
-   "rating": null
-  },
-  {
    "id": 1540824,
    "title": "Sathyavan Savithiri",
    "lang": "Tamil",
    "genre": "Drama, Crime",
    "date": "2026-11-20",
    "poster": "https://image.tmdb.org/t/p/w342/yOTduYXZmLaeUJbXNAaovnuMtyM.jpg",
+   "rating": null
+  },
+  {
+   "id": 1680033,
+   "title": "Appa Kutty",
+   "lang": "Tamil",
+   "genre": "Crime, Thriller",
+   "date": "2026-11-20",
+   "poster": "https://image.tmdb.org/t/p/w342/r7cLAWG82my54sXZI2xJRMLCmng.jpg",
    "rating": null
   },
   {
@@ -43,34 +43,7 @@
    "lang": "Tamil",
    "genre": "Horror, Comedy",
    "date": "2026-12-18",
-   "poster": "https://image.tmdb.org/t/p/w342/66bVBd2XqsrYyuwdFnpIVDKMaT5.jpg",
-   "rating": null
-  },
-  {
-   "id": 1213227,
-   "title": "Train",
-   "lang": "Tamil",
-   "genre": "Action, Thriller",
-   "date": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
-   "rating": null
-  },
-  {
-   "id": 1728047,
-   "title": "Delivery Boy",
-   "lang": "Tamil",
-   "genre": "Action, Drama",
-   "date": "2026-11-27",
-   "poster": "https://image.tmdb.org/t/p/w342/xAzU6xlo75qfa0xuk3EGAW1b2JM.jpg",
-   "rating": null
-  },
-  {
-   "id": 1544033,
-   "title": "Asareeri",
-   "lang": "Tamil",
-   "genre": "Thriller, Action",
-   "date": "2027-01-01",
-   "poster": "https://image.tmdb.org/t/p/w342/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/mgCiVla1zKYB7AUuBF0vZOtdNkc.jpg",
    "rating": null
   },
   {
@@ -89,6 +62,33 @@
    "genre": "Romance, Comedy",
    "date": "2026-12-04",
    "poster": "https://image.tmdb.org/t/p/w342/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg",
+   "rating": null
+  },
+  {
+   "id": 1213227,
+   "title": "Train",
+   "lang": "Tamil",
+   "genre": "Action, Thriller",
+   "date": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
+   "rating": null
+  },
+  {
+   "id": 1544033,
+   "title": "Asareeri",
+   "lang": "Tamil",
+   "genre": "Thriller, Action",
+   "date": "2027-01-01",
+   "poster": "https://image.tmdb.org/t/p/w342/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
+   "rating": null
+  },
+  {
+   "id": 1728047,
+   "title": "Delivery Boy",
+   "lang": "Tamil",
+   "genre": "Action, Drama",
+   "date": "2026-11-27",
+   "poster": "https://image.tmdb.org/t/p/w342/xAzU6xlo75qfa0xuk3EGAW1b2JM.jpg",
    "rating": null
   },
   {
@@ -119,13 +119,13 @@
    "rating": 7.6
   },
   {
-   "id": 1381273,
-   "title": "Paper Tiger",
+   "id": 1765072,
+   "title": "You Can See Everything",
    "lang": "English",
-   "genre": "Crime, Drama",
-   "date": "2026-11-27",
-   "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-   "rating": 7.1
+   "genre": "Documentary",
+   "date": "2026-11-26",
+   "poster": "https://image.tmdb.org/t/p/w342/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+   "rating": 8.3
   }
  ]
 }
