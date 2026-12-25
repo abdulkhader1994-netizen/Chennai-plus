@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-25T08:46:03.623Z",
+ "updated": "2026-12-25T16:22:00.310Z",
  "items": [
+  {
+   "id": 1713187,
+   "title": "Thagappan",
+   "lang": "Tamil",
+   "genre": "Action, Drama",
+   "date": "2026-12-24",
+   "poster": "https://image.tmdb.org/t/p/w342/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+   "rating": null
+  },
+  {
+   "id": 1306500,
+   "title": "Moon Walk",
+   "lang": "Tamil",
+   "genre": "Comedy, Drama",
+   "date": "2026-12-24",
+   "poster": "https://image.tmdb.org/t/p/w342/r6tHsCtTnLJ7aK6B8yl25jY49Jq.jpg",
+   "rating": null
+  },
+  {
+   "id": 1540824,
+   "title": "Sathyavan Savithiri",
+   "lang": "Tamil",
+   "genre": "Drama, Crime",
+   "date": "2026-11-20",
+   "poster": "https://image.tmdb.org/t/p/w342/yOTduYXZmLaeUJbXNAaovnuMtyM.jpg",
+   "rating": null
+  },
   {
    "id": 1680033,
    "title": "Appa Kutty",
@@ -11,12 +38,12 @@
    "rating": null
   },
   {
-   "id": 1540824,
-   "title": "Sathyavan Savithiri",
+   "id": 1213227,
+   "title": "Train",
    "lang": "Tamil",
-   "genre": "Drama, Crime",
-   "date": "2026-11-20",
-   "poster": "https://image.tmdb.org/t/p/w342/yOTduYXZmLaeUJbXNAaovnuMtyM.jpg",
+   "genre": "Action, Thriller",
+   "date": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
    "rating": null
   },
   {
@@ -38,30 +65,12 @@
    "rating": null
   },
   {
-   "id": 1306500,
-   "title": "Moon Walk",
+   "id": 1318314,
+   "title": "Irandu Vaanam",
    "lang": "Tamil",
-   "genre": "Comedy, Drama",
-   "date": "2026-12-24",
-   "poster": "https://image.tmdb.org/t/p/w342/r6tHsCtTnLJ7aK6B8yl25jY49Jq.jpg",
-   "rating": null
-  },
-  {
-   "id": 1213227,
-   "title": "Train",
-   "lang": "Tamil",
-   "genre": "Action, Thriller",
-   "date": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
-   "rating": null
-  },
-  {
-   "id": 1713187,
-   "title": "Thagappan",
-   "lang": "Tamil",
-   "genre": "Action, Drama",
-   "date": "2026-12-24",
-   "poster": "https://image.tmdb.org/t/p/w342/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+   "genre": "Romance, Fantasy",
+   "date": "2026-12-25",
+   "poster": "https://image.tmdb.org/t/p/w342/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
    "rating": null
   },
   {
@@ -83,21 +92,12 @@
    "rating": null
   },
   {
-   "id": 1596658,
-   "title": "Hello Kadhal",
-   "lang": "Tamil",
-   "genre": "Romance, Comedy",
-   "date": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg",
-   "rating": null
-  },
-  {
    "id": 1003596,
    "title": "Avengers: Doomsday",
    "lang": "English",
    "genre": "Science Fiction, Action",
    "date": "2026-12-17",
-   "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/fmcKCDdPXJkE3UbVwbmFuimqQX4.jpg",
    "rating": 6.6
   },
   {
