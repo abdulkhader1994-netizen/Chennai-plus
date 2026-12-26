@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:22:00.310Z",
+ "updated": "2026-12-26T01:37:33.712Z",
  "items": [
   {
    "id": 1713187,
@@ -17,24 +17,6 @@
    "genre": "Comedy, Drama",
    "date": "2026-12-24",
    "poster": "https://image.tmdb.org/t/p/w342/r6tHsCtTnLJ7aK6B8yl25jY49Jq.jpg",
-   "rating": null
-  },
-  {
-   "id": 1540824,
-   "title": "Sathyavan Savithiri",
-   "lang": "Tamil",
-   "genre": "Drama, Crime",
-   "date": "2026-11-20",
-   "poster": "https://image.tmdb.org/t/p/w342/yOTduYXZmLaeUJbXNAaovnuMtyM.jpg",
-   "rating": null
-  },
-  {
-   "id": 1680033,
-   "title": "Appa Kutty",
-   "lang": "Tamil",
-   "genre": "Crime, Thriller",
-   "date": "2026-11-20",
-   "poster": "https://image.tmdb.org/t/p/w342/r7cLAWG82my54sXZI2xJRMLCmng.jpg",
    "rating": null
   },
   {
@@ -68,7 +50,7 @@
    "id": 1318314,
    "title": "Irandu Vaanam",
    "lang": "Tamil",
-   "genre": "Romance, Fantasy",
+   "genre": "Fantasy, Romance",
    "date": "2026-12-25",
    "poster": "https://image.tmdb.org/t/p/w342/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
    "rating": null
@@ -89,6 +71,24 @@
    "genre": "Thriller, Action",
    "date": "2027-01-01",
    "poster": "https://image.tmdb.org/t/p/w342/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
+   "rating": null
+  },
+  {
+   "id": 1596658,
+   "title": "Hello Kadhal",
+   "lang": "Tamil",
+   "genre": "Romance, Comedy",
+   "date": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/dtrEBOiDFwcdTb1gnxDzUsTq6q9.jpg",
+   "rating": null
+  },
+  {
+   "id": 1856544,
+   "title": "Vadamanjuviratu",
+   "lang": "Tamil",
+   "genre": "Action, Drama",
+   "date": "2026-12-11",
+   "poster": "https://image.tmdb.org/t/p/w342/v3LpkyD1PDwMl7VXC4Xtnx2YgJd.jpg",
    "rating": null
   },
   {
