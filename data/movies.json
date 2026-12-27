@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:28:18.605Z",
+ "updated": "2026-12-27T09:57:10.443Z",
  "items": [
   {
    "id": 1713187,
@@ -65,15 +65,6 @@
    "rating": null
   },
   {
-   "id": 1634545,
-   "title": "Signal at 11:30",
-   "lang": "Tamil",
-   "genre": "Mystery, Thriller",
-   "date": "2026-11-27",
-   "poster": "https://image.tmdb.org/t/p/w342/czlaICKGbzAeGh9h9fD7xRIYrsK.jpg",
-   "rating": null
-  },
-  {
    "id": 1596658,
    "title": "Hello Kadhal",
    "lang": "Tamil",
@@ -89,6 +80,15 @@
    "genre": "Action, Drama",
    "date": "2026-11-27",
    "poster": "https://image.tmdb.org/t/p/w342/xAzU6xlo75qfa0xuk3EGAW1b2JM.jpg",
+   "rating": null
+  },
+  {
+   "id": 1634545,
+   "title": "Signal at 11:30",
+   "lang": "Tamil",
+   "genre": "Mystery, Thriller",
+   "date": "2026-11-27",
+   "poster": "https://image.tmdb.org/t/p/w342/czlaICKGbzAeGh9h9fD7xRIYrsK.jpg",
    "rating": null
   },
   {
@@ -113,7 +113,7 @@
    "id": 1457866,
    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
    "lang": "English",
-   "genre": "Comedy, Drama",
+   "genre": "Comedy, Crime",
    "date": "2026-11-25",
    "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
    "rating": 7.4
