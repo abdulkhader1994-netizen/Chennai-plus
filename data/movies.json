@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:31:33.838Z",
+ "updated": "2026-12-28T20:42:10.304Z",
  "items": [
   {
    "id": 1318314,
@@ -29,15 +29,6 @@
    "rating": null
   },
   {
-   "id": 1675315,
-   "title": "Love Bite",
-   "lang": "Tamil",
-   "genre": "Horror, Comedy",
-   "date": "2026-12-18",
-   "poster": "https://image.tmdb.org/t/p/w342/mgCiVla1zKYB7AUuBF0vZOtdNkc.jpg",
-   "rating": null
-  },
-  {
    "id": 1213227,
    "title": "Train",
    "lang": "Tamil",
@@ -47,12 +38,39 @@
    "rating": null
   },
   {
+   "id": 1675315,
+   "title": "Love Bite",
+   "lang": "Tamil",
+   "genre": "Horror, Comedy",
+   "date": "2026-12-18",
+   "poster": "https://image.tmdb.org/t/p/w342/mgCiVla1zKYB7AUuBF0vZOtdNkc.jpg",
+   "rating": null
+  },
+  {
    "id": 1503283,
    "title": "Makkal Kaavalan",
    "lang": "Tamil",
    "genre": "Drama, Action",
    "date": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/ArXIMxGEwgsXcWGaXG7ny1cLJSU.jpg",
+   "rating": null
+  },
+  {
+   "id": 1634545,
+   "title": "Signal at 11:30",
+   "lang": "Tamil",
+   "genre": "Mystery, Thriller",
+   "date": "2026-11-27",
+   "poster": "https://image.tmdb.org/t/p/w342/czlaICKGbzAeGh9h9fD7xRIYrsK.jpg",
+   "rating": null
+  },
+  {
+   "id": 1728047,
+   "title": "Delivery Boy",
+   "lang": "Tamil",
+   "genre": "Action, Drama",
+   "date": "2026-11-27",
+   "poster": "https://image.tmdb.org/t/p/w342/xAzU6xlo75qfa0xuk3EGAW1b2JM.jpg",
    "rating": null
   },
   {
@@ -74,31 +92,13 @@
    "rating": null
   },
   {
-   "id": 1728047,
-   "title": "Delivery Boy",
-   "lang": "Tamil",
-   "genre": "Action, Drama",
-   "date": "2026-11-27",
-   "poster": "https://image.tmdb.org/t/p/w342/xAzU6xlo75qfa0xuk3EGAW1b2JM.jpg",
-   "rating": null
-  },
-  {
-   "id": 1634545,
-   "title": "Signal at 11:30",
-   "lang": "Tamil",
-   "genre": "Mystery, Thriller",
-   "date": "2026-11-27",
-   "poster": "https://image.tmdb.org/t/p/w342/czlaICKGbzAeGh9h9fD7xRIYrsK.jpg",
-   "rating": null
-  },
-  {
    "id": 1003596,
    "title": "Avengers: Doomsday",
    "lang": "English",
    "genre": "Science Fiction, Action",
    "date": "2026-12-17",
    "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
-   "rating": 6.6
+   "rating": 6.5
   },
   {
    "id": 1170608,
@@ -116,7 +116,7 @@
    "genre": "Comedy, Crime",
    "date": "2026-11-25",
    "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-   "rating": 7.3
+   "rating": 7.4
   },
   {
    "id": 1300968,
