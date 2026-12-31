@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:31:15.349Z",
+ "updated": "2026-12-31T18:31:11.514Z",
  "items": [
   {
    "id": 1318314,
@@ -56,15 +56,6 @@
    "rating": null
   },
   {
-   "id": 1634545,
-   "title": "Signal at 11:30",
-   "lang": "Tamil",
-   "genre": "Mystery, Thriller",
-   "date": "2026-11-27",
-   "poster": "https://image.tmdb.org/t/p/w342/czlaICKGbzAeGh9h9fD7xRIYrsK.jpg",
-   "rating": null
-  },
-  {
    "id": 1596658,
    "title": "Hello Kadhal",
    "lang": "Tamil",
@@ -80,6 +71,15 @@
    "genre": "Documentary",
    "date": "2027-01-14",
    "poster": "https://image.tmdb.org/t/p/w342/p1BZNU4reLqjecKIm89qjBfMmCL.jpg",
+   "rating": null
+  },
+  {
+   "id": 1634545,
+   "title": "Signal at 11:30",
+   "lang": "Tamil",
+   "genre": "Mystery, Thriller",
+   "date": "2026-11-27",
+   "poster": "https://image.tmdb.org/t/p/w342/czlaICKGbzAeGh9h9fD7xRIYrsK.jpg",
    "rating": null
   },
   {
@@ -110,15 +110,6 @@
    "rating": 7.4
   },
   {
-   "id": 1457866,
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "lang": "English",
-   "genre": "Comedy, Crime",
-   "date": "2026-11-25",
-   "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-   "rating": 7.2
-  },
-  {
    "id": 1260649,
    "title": "Jumanji: Open World",
    "lang": "English",
@@ -126,6 +117,15 @@
    "date": "2026-12-31",
    "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
    "rating": 6.9
+  },
+  {
+   "id": 1457866,
+   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "lang": "English",
+   "genre": "Comedy, Crime",
+   "date": "2026-11-25",
+   "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+   "rating": 7.3
   }
  ]
 }
