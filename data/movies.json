@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:29:06.200Z",
+ "updated": "2027-01-01T15:59:17.072Z",
  "items": [
   {
    "id": 1318314,
@@ -65,15 +65,6 @@
    "rating": null
   },
   {
-   "id": 1606196,
-   "title": "Gladiators",
-   "lang": "Tamil",
-   "genre": "Documentary",
-   "date": "2027-01-14",
-   "poster": "https://image.tmdb.org/t/p/w342/p1BZNU4reLqjecKIm89qjBfMmCL.jpg",
-   "rating": null
-  },
-  {
    "id": 1634545,
    "title": "Signal at 11:30",
    "lang": "Tamil",
@@ -83,12 +74,21 @@
    "rating": null
   },
   {
-   "id": 1728047,
-   "title": "Delivery Boy",
+   "id": 1606196,
+   "title": "Gladiators",
    "lang": "Tamil",
-   "genre": "Action, Drama",
-   "date": "2026-11-27",
-   "poster": "https://image.tmdb.org/t/p/w342/xAzU6xlo75qfa0xuk3EGAW1b2JM.jpg",
+   "genre": "Documentary",
+   "date": "2027-01-14",
+   "poster": "https://image.tmdb.org/t/p/w342/p1BZNU4reLqjecKIm89qjBfMmCL.jpg",
+   "rating": null
+  },
+  {
+   "id": 1607621,
+   "title": "Arjunan Per Paththu",
+   "lang": "Tamil",
+   "genre": "Crime, Drama",
+   "date": "2027-01-01",
+   "poster": "https://image.tmdb.org/t/p/w342/bhTfgftrdyo8doIfEPHlnkfZ9pB.jpg",
    "rating": null
   },
   {
