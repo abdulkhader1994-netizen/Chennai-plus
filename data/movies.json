@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:31:11.514Z",
+ "updated": "2027-01-01T07:29:06.200Z",
  "items": [
   {
    "id": 1318314,
@@ -7,7 +7,7 @@
    "lang": "Tamil",
    "genre": "Romance, Drama",
    "date": "2026-12-25",
-   "poster": "https://image.tmdb.org/t/p/w342/3ltwyyeJIOW5TLSONFis2e7756F.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg",
    "rating": null
   },
   {
@@ -17,6 +17,15 @@
    "genre": "Action, Drama",
    "date": "2026-12-24",
    "poster": "https://image.tmdb.org/t/p/w342/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+   "rating": null
+  },
+  {
+   "id": 1596658,
+   "title": "Hello Kadhal",
+   "lang": "Tamil",
+   "genre": "Romance, Comedy",
+   "date": "2026-12-04",
+   "poster": "https://image.tmdb.org/t/p/w342/jxUi4nDuWq8qz49B3D1rxU9AvRm.jpg",
    "rating": null
   },
   {
@@ -43,7 +52,7 @@
    "lang": "Tamil",
    "genre": "Horror, Comedy",
    "date": "2026-12-18",
-   "poster": "https://image.tmdb.org/t/p/w342/mgCiVla1zKYB7AUuBF0vZOtdNkc.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/66bVBd2XqsrYyuwdFnpIVDKMaT5.jpg",
    "rating": null
   },
   {
@@ -53,15 +62,6 @@
    "genre": "Drama, Action",
    "date": "2026-12-04",
    "poster": "https://image.tmdb.org/t/p/w342/vlMckLoefoqzdeI6YqhcYyYS6Wz.jpg",
-   "rating": null
-  },
-  {
-   "id": 1596658,
-   "title": "Hello Kadhal",
-   "lang": "Tamil",
-   "genre": "Romance, Comedy",
-   "date": "2026-12-04",
-   "poster": "https://image.tmdb.org/t/p/w342/jxUi4nDuWq8qz49B3D1rxU9AvRm.jpg",
    "rating": null
   },
   {
@@ -97,7 +97,7 @@
    "lang": "English",
    "genre": "Science Fiction, Action",
    "date": "2026-12-17",
-   "poster": "https://image.tmdb.org/t/p/w342/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
    "rating": 6.5
   },
   {
