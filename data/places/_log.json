@@ -1,8 +1,9 @@
 {
- "at": "2027-01-01T17:34:43.267Z",
+ "at": "2027-01-01T23:50:04.425Z",
  "summary": {
-  "petrol": 274,
-  "mall": 79
+  "hospital": 903
  },
- "log": []
+ "log": [
+  "maps.mail.ru: HTTP 504"
+ ]
 }
